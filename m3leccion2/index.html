@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de Seguridad - Módulo 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="l-container">
+        <h1>Panel de Control de Seguridad</h1>
+
+        <section class="ficha-seguridad ficha-seguridad--alerta-alta">
+            
+            <div class="ficha-seguridad__header">
+                <h2 class="ficha-seguridad__titulo">Vulnerabilidad Detectada</h2>
+                <span class="is-active">Sistema Protegido</span>
+            </div>
+
+            <div class="ficha-seguridad__cuerpo media-box theme-dark">
+                <p class="ficha-seguridad__descripcion">
+                    Se ha detectado un intento de acceso no autorizado en el puerto 8080. 
+                    Protocolo de mitigación activado.
+                </p>
+            </div>
+
+            <div class="ficha-seguridad__footer">
+                <button class="btn-accion btn-accion--peligro">Bloquear IP</button>
+                <button class="btn-accion">Ignorar</button>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+</html>
